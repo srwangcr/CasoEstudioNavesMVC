@@ -1,0 +1,3 @@
+# Redirige la raíz del proyecto hacia la carpeta pública
+RewriteEngine On
+RewriteRule ^$ public/ [L]
